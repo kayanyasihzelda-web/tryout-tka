@@ -9,7 +9,7 @@ const CONFIG_UJIAN = {
     tokenUjian: "TKA2026",
 
     // PIN Khusus Proktor / Operator (untuk Setting Ujian & Buka Kunci Layar)
-    pinOperator: "abc12345",
+    pinOperator: "123456",
 
     // Pengaturan Bawaan (bisa diubah langsung dari menu Setting Proktor di web)
     durasiMenit: 60,
