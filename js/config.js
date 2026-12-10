@@ -2,7 +2,7 @@
 // PENGATURAN APLIKASI SIMULASI TKA SD 2026 (VERSI 3 - PROKTOR & LOCK LAYAR)
 // =========================================================================
 const CONFIG_UJIAN = {
-    namaPenyelenggara: "Bimbel Saung Ajar • Simulasi TKA SD 2026",
+    namaPenyelenggara: "SMPI AL MUJAHIDIN PAMULANG • Simulasi TKA SD 2026",
     subJudul: "Pusat Latihan Asesmen Literasi & Numerasi",
 
     // Token Login Peserta (kosongkan "" jika tidak ingin pakai token)
