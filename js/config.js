@@ -19,4 +19,4 @@ const CONFIG_UJIAN = {
 
     // Tempelkan URL Web App Google Apps Script Anda di sini (lihat PANDUAN_LENGKAP.txt):
     gasWebAppUrl: "https://script.google.com/macros/s/AKfycbw7oHFilJvG6HcWUQjyfAL1uJolDrMFi3r2e0JT_yUZjXOtFsWKmu3CBGgBsznpDeWV/exec"
-};https://script.google.com/macros/s/AKfycbw7oHFilJvG6HcWUQjyfAL1uJolDrMFi3r2e0JT_yUZjXOtFsWKmu3CBGgBsznpDeWV/exec
+};
