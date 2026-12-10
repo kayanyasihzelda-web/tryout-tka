@@ -13,10 +13,10 @@ const CONFIG_UJIAN = {
 
     // Pengaturan Bawaan (bisa diubah langsung dari menu Setting Proktor di web)
     durasiMenit: 60,
-    jumlahSoal: 30,       // Maksimal 30 soal per mapel
-    acakSoal: false,      // true = urutan soal diacak, false = urut 1-30
+    jumlahSoal: 30,      // Maksimal 30 soal per mapel
+    acakSoal: false,     // true = urutan soal diacak, false = urut 1-30
     kunciLayarAktif: true, // true = wajib fullscreen & kunci jika keluar layar
 
     // Tempelkan URL Web App Google Apps Script Anda di sini (lihat PANDUAN_LENGKAP.txt):
     gasWebAppUrl: "https://script.google.com/macros/s/AKfycbw7oHFilJvG6HcWUQjyfAL1uJolDrMFi3r2e0JT_yUZjXOtFsWKmu3CBGgBsznpDeWV/exec"
-};
+};https://script.google.com/macros/s/AKfycbw7oHFilJvG6HcWUQjyfAL1uJolDrMFi3r2e0JT_yUZjXOtFsWKmu3CBGgBsznpDeWV/exec
